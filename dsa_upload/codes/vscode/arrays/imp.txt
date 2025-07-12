@@ -1,0 +1,14 @@
+left rotate an array by d places
+maximum difference
+stock buy and sell
+trapping water
+maximum sum subarray
+max circular sum subarray
+sliding window technique
+maximum appearing element in the range
+
+
+--TIP:- USE MODULAR  WHEREVER NEED TO STORE 2 INFO AT 1 INDEX IN ARRAY
+
+rearrange array alternately
+maximum index

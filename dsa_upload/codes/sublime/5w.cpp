@@ -1,0 +1,40 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+
+
+int func(int a[],int b)
+{
+	int res=0;
+	int curr=0;
+	for (int i = 0; i <b-1; ++i)
+	{
+		if ((((a[i]%2)==0) && ((a[i+1]%2)==0)) ||(((a[i]%2)==1) && ((a[i+1]%2)==1)))
+		{
+			curr=0;
+		}
+		else
+		{
+			curr++;
+            res=max(res,curr);
+            
+		}
+	}
+	
+	res=res+1;
+	return res;
+}
+int main(int argc, char const *argv[])
+{
+	int a;
+	cin>>a;
+	int b[a];
+	for (int i = 0; i < a; ++i)
+	{
+		cin>>b[i];
+	}
+    cout<<func(b,a);
+    
+    
+	return 0;
+}

@@ -1,0 +1,5 @@
+tail recursion
+joseph problem
+permutations of a given string
+power of numbers
+power set

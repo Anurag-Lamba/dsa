@@ -1,0 +1,13 @@
+//flow decided
+
+graph (1)
+tree->bst->heap->trie->segment and binary index tree->disjoint set (6)
+searching->sorting->greedy(3)
+recursion->backtracking->dp  (3)
+array->strings->link list->stack->queue->deque (6)
+intro->maths->bit magic->matrix->hashing(5)
+
+
+
+
+array  week

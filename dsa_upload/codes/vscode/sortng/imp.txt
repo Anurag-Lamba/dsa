@@ -1,0 +1,61 @@
+
+stable_sort stl in c++
+
+
+ -heap sort-based on selection sort ,why min heap not used in heap sort->we can use,but in
+ need extra space
+ -in general quick sort better than merge sort
+
+PROBLEMS
+ count inversions
+ kth smallest
+ sort array with two or three type(dutch national flag algo)
+ merge overlapping intervals
+ meeting max guests,minimum platforms,max meetings in one room (always failed in this)
+ number of triangles
+ sort by absolute diff(stable sort concept)
+ merge without extra space
+ triplet sum in array
+ merge 3 sorted array
+ closer to sort
+ min swaps to sort(cycle sort)
+
+
+
+
+ bubble sort- stable,O(n2),O(1)
+     push max element to end
+     coctail sort-advance bubble sort
+
+ selection sort- not stable,O(n2),O(1)
+      Selection sort is a simple and efficient sorting algorithm that works
+      by repeatedly selecting the smallest (or largest) element from the unsorted portion
+      of the list and moving it to the sorted portion of the list. 
+
+ insertion sort- efficient for small data values, stable,O(n2),O(1)
+      The array is virtually split into a sorted and an unsorted part. Values from the
+      unsorted part are picked and placed at the correct position in the sorted part.
+
+ merge sort- divide and conquor algo,θ(Nlog(N)),O(N),stable
+         -well suited for linked list
+         -merge function imp
+         -intersection,union
+         -count number of inversions imp Q
+
+
+ quick sort- divide and conquor algo,θ(Nlog(N)),O(N),not stable,worst case O(n2)
+         - 3 type of partition
+
+ cycle sort- O(n2),O(1),unstable
+         -used to find min number of swaps to sort array ,but for same problem we can use graph
+         -if array include elements only from 1to N,without rotation work can be done
+  
+ heap sort- similar to selection sort,O(N log N),O(log n)
+
+ counting sort- when elements are in range from 0 to k-1,k should be linear multiple of n
+         -O(n+k),O(n)
+
+ radix sort- better than counting sort if k is greater than n2
+      //O(d*(n+b))  //space O(n+b)
+
+ bucket sort- used when uniformly distributed, O(k)*O(n/k) ,if insertion sort used

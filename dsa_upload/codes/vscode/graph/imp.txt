@@ -1,0 +1,24 @@
+
+kahn algo work only for DAG
+do not use topological sort using dfs for detecting cycle in directed graph
+similarity between msm and dijkstra
+
+
+All algorithms
+articulation point,bridges,tarjan algorithms
+minimum number of swap to sort problem
+visited array in dijkstra with pq help in optimization
+alien dictionary
+Construct binary palindrome by repeated appending and trimming (gfg Q statement wrong)
+shortest path by Removing K walls
+
+circles of strings-new concept of euler graph
+
+De Bruijn sequence concept in find the string problem
+
+
+possible paths between two vertics
+dist of nearest cell having 1 (why tle in some soln,please check)
+mother vertex
+rotten oranges
+Minimum Cost Path(better soln with dp if source and target are not top left and right bottom, also only two movements are allowed)

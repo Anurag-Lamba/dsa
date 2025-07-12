@@ -1,0 +1,4 @@
+odd occuring element
+read theory
+max and problem
+power set

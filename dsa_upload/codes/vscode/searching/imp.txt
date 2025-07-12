@@ -1,0 +1,11 @@
+
+
+stl for binary_search,lower_bound,upper_bound
+
+//basic binary searching
+//Search in a rotated sorted array,find peak
+//TWO POINTER APPROCH
+//median of two sorted array
+//repeating elements
+//allocate minimum number of pages
+//count number of time element repeated

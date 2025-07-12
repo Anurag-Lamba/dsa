@@ -1,0 +1,1 @@
+{"name":"Local: Merge overlapping intervals","url":"e:\\skill\\gfg\\vscode\\sortng\\videos\\Merge overlapping intervals.cpp","tests":[{"id":1689445243042,"input":"4\n1 3 2 4 6 8 9 10","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\skill\\gfg\\vscode\\sortng\\videos\\Merge overlapping intervals.cpp","group":"local","local":true}

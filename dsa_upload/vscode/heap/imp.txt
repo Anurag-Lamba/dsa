@@ -1,0 +1,11 @@
+
+
+//basic heap operations
+//heap with node as voilation-heapify operation
+//given random array,buildHeap operation to form heap
+//heap sort-based on selection sort ,why min heap not used in heap sort->we can use,but in
+ need extra space
+//merge k sorted array
+//find median of stream
+//top k frequent elements
+//rearrange charcters
